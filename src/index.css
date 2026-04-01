@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* React Flow Customizations */
+.react-flow__handle {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.react-flow__handle:hover {
+  background-color: #f97316 !important;
+  transform: scale(1.3);
+}
+
+.react-flow__edge-path {
+  stroke: #18181b;
+  stroke-width: 2.5;
+  transition: stroke 0.2s ease;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #f97316;
+  stroke-width: 4;
+}
+
+.react-flow__controls {
+  box-shadow: 6px 6px 0px 0px rgba(0,0,0,1) !important;
+  border: 2px solid #18181b !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  border-bottom: 1px solid #e4e4e7 !important;
+  background: white !important;
+  transition: all 0.2s ease !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #f4f4f5 !important;
+  color: #f97316 !important;
+}
+
+.react-flow__background {
+  background-color: #fafafa;
+}
+
+/* Markdown Styles */
+.markdown-body {
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  color: #27272a;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  font-weight: 800;
+  color: #09090b;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+}
+
+.markdown-body p {
+  margin-bottom: 1rem;
+}
+
+.markdown-body code {
+  font-family: var(--font-mono);
+  background-color: #f4f4f5;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+}
+
+.markdown-body pre {
+  background-color: #18181b;
+  color: #f4f4f5;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+  border: 2px solid #000;
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+}
